@@ -1,88 +1,67 @@
-# 컴퓨터 개론 | 강의교안과 실습실
+# 컴퓨터 개론
 
-**13개 장 · 51개 절 · 실습 26개**
+**13개 장 · 51개 절 · 실습 26개 · 연습문제 408문항**
 
-버스 도착 안내에 표시되는 4분은 어떻게 계산할까? 같은 프로그램도 메모리 접근 순서에 따라 실행 시간이 달라지는 이유는 무엇일까? 이 저장소에서는 교재의 개념을 읽고, 입력 조건을 바꿔 결과를 예측한 뒤, 실행 기록으로 그 이유를 확인할 수 있습니다.
+[강의 자료실](./index.html) · [수업 안내](./index.html#u0) · [전체 목차](./index.html#u3) · [강의 계획서](./index.html#u4) · [교재 검색](./index.html#search) · [찾아보기](./index.html#u95)
 
-[강의교안](./Computer_Introduction_Illustrated.html) · [실습실](./Computer_Introduction_Labs.html) · [장별 실습](#장별-실습) · [실습 기록 제출](#실습-기록-제출)
+버스 도착 시간을 계산하는 과정부터 데이터베이스 질의, 인공지능 모델 학습, 정보 보안까지 다룹니다. 각 장에서 강의를 읽고 두 가지 실습으로 입력값에 따라 결과가 어떻게 바뀌는지 확인할 수 있습니다.
 
-## 시작하기
+## 강의 시작하기
 
-1. 저장소에서 **Code → Download ZIP**을 선택해 압축을 풉니다. 실습만 진행하려면 실습실 HTML 한 개만 내려받아도 됩니다.
-2. 강의교안과 실습실을 브라우저의 서로 다른 탭에 엽니다. 별도 설치나 서버, API 키가 필요하지 않습니다.
-3. 실습실에서 장과 **A** 또는 **B**를 고릅니다. 제목 옆의 절 번호와 쪽수로 교안에서 연결되는 개념을 찾습니다.
-4. 기본 결과를 확인한 다음 입력을 바꾸고 **실행**을 누릅니다. **결과 확인**으로 과제 조건을 검사하고 **관찰 기록**을 작성합니다.
+- **전체 수업**은 `index.html`에서 시작합니다. 장 제목을 누르면 강의가 열리고 **실습 A** 또는 **실습 B**를 누르면 해당 실습이 열립니다. 검색창에 `7장`, `7.3`, `SQL`처럼 입력해 보세요.
+- **한 장만 공부할 때**는 해당 HTML 파일 하나를 내려받아 브라우저에서 엽니다. 그 장의 본문, 그림, 연습문제와 실습 두 개를 인터넷 연결 없이 사용할 수 있습니다.
+- **실습에서 교안으로 돌아갈 때**는 실습 제목 옆의 교재 절 번호와 쪽수를 누릅니다. 같은 탭에서 돌아오면 입력한 값이 복원됩니다.
 
-> GitHub 저장소 화면에서 HTML 소스가 보이면 파일을 내려받아 여세요. 아래 표의 바로가기는 HTML을 실행할 수 있는 정적 사이트 환경에서 해당 장이나 실습으로 이동합니다.
+> GitHub 저장소에서 아래 링크를 눌렀을 때 HTML 코드가 보이면 수업에서 안내한 GitHub Pages 주소를 여세요. PC에서 보려면 **Code → Download ZIP**으로 내려받아 압축을 모두 풀고 `index.html`을 엽니다.
 
-| 파일 | 수록 내용 |
-| --- | --- |
-| [Computer_Introduction_Illustrated.html](./Computer_Introduction_Illustrated.html) | 교재 336쪽에 대응하는 강의 화면 97개, 그림과 삽화, 개념도, 용어 검색, 연습문제, 텍스트 보기와 인쇄 |
-| [Computer_Introduction_Labs.html](./Computer_Introduction_Labs.html) | 장별 실습 2개, 입력 편집, 결과 시각화, 실행 기록, 힌트, 과제 판정, 관찰 기록과 내보내기 |
-| [README.md](./README.md) | 실행 방법과 교재·실습 연결표 |
+## 장별 강의와 실습
 
-## 장별 실습
+강의 제목은 각 장의 첫 화면에, 실습 이름은 실행 화면에 연결됩니다. 실습 옆의 번호는 관련 교재 절입니다.
 
 | 강의교안 | 실습 A | 실습 B |
 | --- | --- | --- |
-| [01. 초연결과 현대 사회의 만남](./Computer_Introduction_Illustrated.html#u5) | [버스 도착 시간과 전송 지연](./Computer_Introduction_Labs.html#lab-01-a) · 1.1절 | [회선 속도와 디지털 격차](./Computer_Introduction_Labs.html#lab-01-b) · 1.4절 |
-| [02. 컴퓨터와 정보의 표현](./Computer_Introduction_Illustrated.html#u12) | [8비트 정수와 2의 보수](./Computer_Introduction_Labs.html#lab-02-a) · 2.2절 | [4비트 전가산기](./Computer_Introduction_Labs.html#lab-02-b) · 2.4절 |
-| [03. 컴퓨터의 구조](./Computer_Introduction_Illustrated.html#u19) | [가상 CPU 명령어 실행](./Computer_Introduction_Labs.html#lab-03-a) · 3.2절 | [직접 사상 캐시 적중률](./Computer_Introduction_Labs.html#lab-03-b) · 3.3절 |
-| [04. 컴퓨터 환경의 지휘자, 운영체제](./Computer_Introduction_Illustrated.html#u26) | [FCFS와 라운드 로빈](./Computer_Introduction_Labs.html#lab-04-a) · 4.2절 | [FIFO와 LRU 페이지 교체](./Computer_Introduction_Labs.html#lab-04-b) · 4.2절 |
-| [05. 소프트웨어와 컴퓨팅 사고력](./Computer_Introduction_Illustrated.html#u33) | [순차 탐색과 이진 탐색](./Computer_Introduction_Labs.html#lab-05-a) · 5.2절 | [다익스트라 최단 경로](./Computer_Introduction_Labs.html#lab-05-b) · 5.3절 |
-| [06. 컴퓨터와 소통하는 프로그래밍 언어](./Computer_Introduction_Illustrated.html#u39) | [산술식과 변수 추적](./Computer_Introduction_Labs.html#lab-06-a) · 6.2절 | [AI 코드의 경계값 테스트](./Computer_Introduction_Labs.html#lab-06-b) · 6.3절 |
-| [07. 데이터베이스와 빅데이터](./Computer_Introduction_Illustrated.html#u45) | [SQLite 조건 검색과 정렬](./Computer_Introduction_Labs.html#lab-07-a) · 7.3절 | [JOIN과 GROUP BY 매출 집계](./Computer_Introduction_Labs.html#lab-07-b) · 7.4절 |
-| [08. 컴퓨터 통신과 네트워크 환경](./Computer_Introduction_Illustrated.html#u53) | [스위치의 MAC 주소 학습](./Computer_Introduction_Labs.html#lab-08-a) · 8.2절 | [IPv4 서브넷 계산](./Computer_Introduction_Labs.html#lab-08-b) · 8.3절 |
-| [09. 인공지능과 딥러닝/머신러닝](./Computer_Introduction_Illustrated.html#u60) | [k-최근접 이웃 분류](./Computer_Introduction_Labs.html#lab-09-a) · 9.3절 | [퍼셉트론의 AND·OR·XOR 학습](./Computer_Introduction_Labs.html#lab-09-b) · 9.4절 |
-| [10. 지능형 멀티미디어와 생성형 AI](./Computer_Introduction_Illustrated.html#u67) | [신호 표본화와 양자화](./Computer_Introduction_Labs.html#lab-10-a) · 10.1절 | [온도와 다음 토큰 선택](./Computer_Introduction_Labs.html#lab-10-b) · 10.3절 |
-| [11. 4차 산업혁명과 최신 IT 융합 기술](./Computer_Introduction_Illustrated.html#u74) | [온실 센서와 환풍기 제어](./Computer_Introduction_Labs.html#lab-11-a) · 11.1절 | [클라우드 용량과 비용](./Computer_Introduction_Labs.html#lab-11-b) · 11.4절 |
-| [12. 모바일 컴퓨팅과 분산 원장 기술](./Computer_Introduction_Illustrated.html#u81) | [기지국 전환과 신호 세기](./Computer_Introduction_Labs.html#lab-12-a) · 12.1절 | [분산 원장 승인과 복제](./Computer_Introduction_Labs.html#lab-12-b) · 12.3절 |
-| [13. AGI 시대의 정보 보안](./Computer_Introduction_Illustrated.html#u88) | [SHA-256 문서 무결성 확인](./Computer_Introduction_Labs.html#lab-13-a) · 13.2절 | [역할별 최소 권한 설계](./Computer_Introduction_Labs.html#lab-13-b) · 13.3절 |
+| [01 초연결과 현대 사회의 만남](./ch01.html) | [버스 도착 시간과 전송 지연](./ch01.html#lab-01-a) · 1.1절 | [회선 속도와 디지털 격차](./ch01.html#lab-01-b) · 1.4절 |
+| [02 컴퓨터와 정보의 표현](./ch02.html) | [8비트 정수와 2의 보수](./ch02.html#lab-02-a) · 2.2절 | [4비트 전가산기](./ch02.html#lab-02-b) · 2.4절 |
+| [03 컴퓨터의 구조](./ch03.html) | [가상 CPU 명령어 실행](./ch03.html#lab-03-a) · 3.2절 | [직접 사상 캐시 적중률](./ch03.html#lab-03-b) · 3.3절 |
+| [04 컴퓨터 환경의 지휘자, 운영체제](./ch04.html) | [FCFS와 라운드 로빈](./ch04.html#lab-04-a) · 4.2절 | [FIFO와 LRU 페이지 교체](./ch04.html#lab-04-b) · 4.2절 |
+| [05 소프트웨어와 컴퓨팅 사고력](./ch05.html) | [순차 탐색과 이진 탐색](./ch05.html#lab-05-a) · 5.2절 | [다익스트라 최단 경로](./ch05.html#lab-05-b) · 5.3절 |
+| [06 컴퓨터와 소통하는 프로그래밍 언어](./ch06.html) | [산술식과 변수 추적](./ch06.html#lab-06-a) · 6.2절 | [AI 코드의 경계값 테스트](./ch06.html#lab-06-b) · 6.3절 |
+| [07 데이터베이스와 빅데이터](./ch07.html) | [SQLite 조건 검색과 정렬](./ch07.html#lab-07-a) · 7.3절 | [JOIN과 GROUP BY 매출 집계](./ch07.html#lab-07-b) · 7.4절 |
+| [08 컴퓨터 통신과 네트워크 환경](./ch08.html) | [스위치의 MAC 주소 학습](./ch08.html#lab-08-a) · 8.2절 | [IPv4 서브넷 계산](./ch08.html#lab-08-b) · 8.3절 |
+| [09 인공지능과 딥러닝/머신러닝](./ch09.html) | [k-최근접 이웃 분류](./ch09.html#lab-09-a) · 9.3절 | [퍼셉트론의 AND·OR·XOR 학습](./ch09.html#lab-09-b) · 9.4절 |
+| [10 지능형 멀티미디어와 생성형 AI](./ch10.html) | [신호 표본화와 양자화](./ch10.html#lab-10-a) · 10.1절 | [온도와 다음 토큰 선택](./ch10.html#lab-10-b) · 10.3절 |
+| [11 4차 산업혁명과 최신 IT 융합 기술](./ch11.html) | [온실 센서와 환풍기 제어](./ch11.html#lab-11-a) · 11.1절 | [클라우드 용량과 비용](./ch11.html#lab-11-b) · 11.4절 |
+| [12 모바일 컴퓨팅과 분산 원장 기술](./ch12.html) | [기지국 전환과 신호 세기](./ch12.html#lab-12-a) · 12.1절 | [분산 원장 승인과 복제](./ch12.html#lab-12-b) · 12.3절 |
+| [13 AGI 시대의 정보 보안](./ch13.html) | [SHA-256 문서 무결성 확인](./ch13.html#lab-13-a) · 13.2절 | [역할별 최소 권한 설계](./ch13.html#lab-13-b) · 13.3절 |
 
-## 첫 실습 예시
+## 실습과 관찰 기록
 
-[01-A 버스 도착 시간](./Computer_Introduction_Labs.html#lab-01-a)에서 차량 단말이 측정한 위치가 정류장에 전달되기까지 걸린 시간을 고려합니다.
+1. [실습 모음](./index.html#lab-01-a)에서 실습을 선택합니다. 슬라이더나 스위치를 조작하면 결과가 바뀝니다. 코드를 편집한 뒤에는 **실행**을 누르거나 `Ctrl + Enter`를 사용하세요. macOS에서는 `⌘ + Enter`도 지원합니다.
+2. **결과 확인**을 눌러 과제 조건을 충족했는지 확인합니다. **관찰 기록**에 바꾼 값과 결과가 달라진 이유를 적습니다.
+3. [실습 기록](./index.html#records)에서 **Markdown 내려받기**를 누르면 최근에 통과한 입력값과 결과, 관찰 내용을 `Computer_Introduction_Lab_Notes.md`로 저장할 수 있습니다.
 
-| 측정 당시 거리 | 평균 속도 | 전송 지연 | 도착까지 남은 시간 |
-| ---: | ---: | ---: | ---: |
-| 3 km | 30 km/h | 0초 | 6분 |
-| 3 km | 36 km/h | 0초 | 5분 |
-| 3 km | 36 km/h | 60초 | 4분 |
+예를 들어 [1장 실습 A](./ch01.html#lab-01-a)에서 남은 거리를 3km, 평균 속도를 시속 30km로 고정하고 전송 지연을 0초에서 60초로 바꿔 보세요. 도착 안내가 6분에서 5분으로 줄어드는 이유를 위치를 측정한 시각과 화면에 표시한 시각으로 나누어 설명해 보세요.
 
-차량이 일정한 속도로 움직인다고 가정하면 3 km를 시속 36 km로 이동하는 데 300초가 걸립니다. 위치 정보가 도착한 시점에 이미 60초가 지났으므로 전광판에는 240초, 즉 4분이 표시됩니다.
+기록은 사용 중인 브라우저에 저장됩니다. 기기나 파일 경로가 바뀌면 이전 기록이 보이지 않을 수 있습니다. PC에서 여러 장의 기록을 한곳에 모으려면 처음부터 **실습 모음** 안에서 장을 전환하세요. 제출 전에는 기록 파일을 내려받아 내용을 확인하세요.
 
-**관찰 질문**　속도와 거리가 같은데도 두 번째와 세 번째 결과가 달라진 이유를 측정 시각과 표시 시각을 구분해 설명해 보세요.
+## GitHub에 올리기
 
-## 실습 도구
+**HTML 14개와 이 README를 합한 15개 파일을 저장소 최상위에 나란히 둡니다.** 그림, 스타일, 실행 코드가 HTML에 들어 있어 별도 폴더나 설치 과정이 필요 없습니다.
 
-| 조작 | 동작 |
-| --- | --- |
-| 슬라이더·선택 버튼·비트 스위치 | 값을 바꾸면 결과가 다시 계산됩니다. |
-| **실행** 또는 `Ctrl + Enter` / `⌘ + Enter` | 편집한 코드와 데이터를 실행합니다. |
-| 재생·이전 단계·다음 단계 | 단계가 있는 실습에서 중간 상태를 살펴봅니다. 아래 수치는 전체 실행의 최종 결과입니다. |
-| **결과 크게 보기** | 실행 결과 오른쪽의 확대 버튼으로 현재 단계의 도표나 표를 크게 봅니다. |
-| **실행 기록**과 **구현 원리와 의사코드** | 계산 과정과 알고리즘을 확인합니다. |
-| **초기화** | 현재 실습의 입력만 기본값으로 되돌립니다. 기존 통과 기록과 메모는 유지됩니다. |
-| **결과 확인** | 현재 입력을 다시 실행해 과제 조건을 검사하고 통과한 입력과 결과를 저장합니다. |
+| 파일 | 수량 | 역할 |
+| --- | ---: | --- |
+| `index.html` | 1 | 전체 목차, 강의 계획서, 교재 검색, 찾아보기, 통합 실습실 |
+| `ch01.html` ~ `ch13.html` | 13 | 장별 강의, 그림, 요약, 연습문제, 실습 A·B |
+| `README.md` | 1 | 저장소 소개와 이용 안내 |
 
-### 실습 환경과 범위
+1. ZIP의 압축을 풀고 파일 15개를 선택합니다. 파일명과 대소문자를 유지하세요.
+2. GitHub 저장소 첫 화면에서 **Add file → Upload files**를 선택합니다. 파일 15개를 한 번에 끌어 놓고 변경 사항을 커밋합니다.
+3. 웹으로 배포할 경우 **Settings → Pages → Build and deployment**에서 **Deploy from a branch**를 선택합니다. 파일을 올린 브랜치와 **/(root)** 항목을 선택하고 **Save**를 누릅니다.
+4. 배포된 주소에서 **7장 실습 A → 교재 7.3절 → 자료실** 순서로 눌러 SQL 실행 결과와 화면 이동을 확인합니다. 학생에게는 배포된 사이트 주소를 공유합니다.
 
-- **3·6장**에서는 수업용 가상 CPU와 제한된 식 해석기를 사용합니다. 명령어나 문법의 지원 범위는 각 편집기 아래에 표시됩니다.
-- **7장**에서는 내장된 SQLite로 예제 상품과 주문 표에 `SELECT` 문을 실행합니다. 매번 새로 만든 임시 데이터베이스를 사용합니다.
-- **8·11·12장**에서는 가상 장치와 합성 데이터를 사용합니다. 네트워크 장비, 클라우드 계정 또는 암호화폐 지갑이 필요하지 않습니다.
-- **9·10장**에서는 작은 표본으로 분류기를 학습하고 예시 점수로 토큰 선택을 실험합니다. 외부 AI 서비스에 입력을 보내지 않습니다.
-- **13장**에서는 브라우저의 Web Crypto API로 SHA-256을 계산합니다. 지원하지 않는 미리보기 환경에서는 내려받은 HTML을 최신 브라우저에서 직접 열어 보세요.
+[GitHub 파일 업로드 안내](https://docs.github.com/ko/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) · [GitHub Pages 게시 설정](https://docs.github.com/ko/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-## 실습 기록 제출
+## 교재와 이용 범위
 
-1. 과제를 통과한 뒤 **관찰 기록**에 바꾼 조건, 관찰한 값, 결과가 달라진 이유를 남깁니다.
-2. 화면 상단 **실습 기록 → Markdown 내려받기**를 선택합니다.
-3. 생성된 `Computer_Introduction_Lab_Notes.md`에서 제출할 항목을 확인하고 수업에서 지정한 경로로 제출합니다.
-
-기록에는 실습별 최근 통과 입력과 결과, 관찰 내용이 담깁니다. 브라우저의 로컬 저장 공간을 사용하므로 컴퓨터를 옮기거나 브라우저 데이터를 지우기 전에 내려받으세요. 개인 정보나 실습 제출물은 공개 저장소에 올리지 마세요.
-
-## 자료 출처와 배포
-
-- 기준 교재는 문석재·정화영 지음, 길벗캠퍼스의 『컴퓨터 개론』입니다. 이론 교안은 교재의 장과 절 순서를 따르고, 실습실은 해당 주제에 맞춘 학습용 예제를 제공합니다.
-- 실습실에 포함된 [sql.js](https://github.com/sql-js/sql.js) 1.13.0의 저작권 및 MIT 라이선스 고지는 **사용 방법 → SQL 실행 엔진과 라이선스**에서 확인할 수 있습니다.
-- 교안은 원교재의 본문과 그림을 포함합니다. 저장소의 공개 범위는 교재의 이용·배포 허용 범위에 맞춰 정해 주세요.
+- 기준 교재는 문석재·정화영 지음, 길벗캠퍼스 『컴퓨터 개론』입니다. 교재 본문과 그림이 포함되어 있으므로 공개 배포 전에 이용 허용 범위와 사이트 공개 설정을 확인하세요.
+- 7장의 SQLite 실습에 사용한 sql.js 1.13.0의 저작권 및 MIT 라이선스는 실습실의 **사용 방법 → SQL 실행 엔진과 라이선스**에서 확인할 수 있습니다.
